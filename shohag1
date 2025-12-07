@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="bn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>আমার ওয়েবসাইট</title>
+  <style>
+    :root{--accent:#06b6d4;--bg:#0f172a;--card:#0b1220;--muted:#94a3b8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;background:linear-gradient(180deg,#071124 0%,#071633 100%);color:#e6eef8;line-height:1.5}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:700;color:var(--accent);font-size:20px}
+    nav a{color:inherit;text-decoration:none;margin-left:18px;opacity:.9}
+    .hero{display:grid;grid-template-columns:1fr;gap:20px;align-items:center;margin-top:28px}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    h1{margin:0;font-size:32px}
+    p.lead{color:var(--muted);margin-top:8px}
+    .btn{display:inline-block;background:linear-gradient(90deg,var(--accent),#10b981);padding:10px 16px;border-radius:10px;color:#021427;text-weight:700;text-decoration:none;margin-top:12px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+    .about ul{padding-left:18px;color:var(--muted)}
+    footer{margin-top:28px;color:var(--muted);font-size:14px;text-align:center}
+    .contact input, .contact textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit}
+    .row{display:flex;gap:12px}
+    @media(min-width:800px){.hero{grid-template-columns:1fr 380px}.grid{grid-template-columns:repeat(3,1fr)}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">আমার ওয়েবসাইট</div>
+      <nav>
+        <a href="#about">পরিচিতি</a>
+        <a href="#services">সার্ভিস</a>
+        <a href="#contact">যোগাযোগ</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <div class="card">
+          <h1>স্বাগতম! আমি তোমার নাম এখানে</h1>
+          <p class="lead">এইটি একটি সরল, এক-পেজ ওয়েবসাইট যা তুমি সহজে কাস্টমাইজ করে নিজের প্রোফাইল, স্কুল প্রজেক্ট বা পোর্টফোলিও হিসাবে ব্যবহার করতে পারবে।</p>
+          <a class="btn" href="#contact">আমার সাথে যোগাযোগ করো</a>
+          <div class="grid">
+            <div class="card about" id="about">
+              <h3>পরিচয়</h3>
+              <p class="lead">আমি --- (তুমি এখানে লিখে দাও) ।</p>
+              <ul>
+                <li>শখ: কোডিং, মিউজিক, ফুটবল</li>
+                <li>শিক্ষা: তোমার স্কুল/ক্লাস</li>
+                <li>লক্ষ্য: ভবিষ্যতে ওয়েব ডেভেলপার</li>
+              </ul>
+            </div>
+            <div class="card" id="services">
+              <h3>সার্ভিস</h3>
+              <p class="lead">ওয়েব পেজ ডিজাইন, লোগো, ছোট প্রজেক্ট বা স্কুল এসাইনমেন্টে সাহায্য।</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>দ্রুত তথ্য</h3>
+        <p class="lead">ঠিকানা (ঐচ্ছিক)</p>
+        <p class="lead">ইমেইল: example@mail.com</p>
+        <hr style="border:none;border-top:1px solid rgba(255,255,255,0.04);margin:12px 0">
+        <h4>গ্যালারি</h4>
+        <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px">
+          <div style="height:80px;background:linear-gradient(180deg,#123 0%,#234 100%);border-radius:8px"></div>
+          <div style="height:80px;background:linear-gradient(180deg,#234 0%,#345 100%);border-radius:8px"></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="card contact" id="contact" style="margin-top:18px">
+      <h3>যোগাযোগ ফর্ম</h3>
+      <p class="lead">নিচে তোমার নাম ও মেসেজ লিখে পাঠিয়ে দাও (এই ফর্মটি কেবল সামনে দেখার উদ্দেশ্যে — সাবমিট কাজ করবে না)।</p>
+      <div style="margin-top:12px">
+        <input placeholder="তোমার নাম" />
+        <div style="height:8px"></div>
+        <input placeholder="ইমেইল (ঐচ্ছিক)" />
+        <div style="height:8px"></div>
+        <textarea rows="4" placeholder="মেসেজ"></textarea>
+        <div style="height:10px"></div>
+        <a class="btn" href="#">পাঠিয়ে দাও</a>
+      </div>
+    </section>
+
+    <footer>
+      © " + new Date().getFullYear() + " তোমার নাম — তৈরি করা হয়েছে ChatGPT এর সাহায্যে
+    </footer>
+  </div>
+
+  <script>
+    // ছোট জাভাস্ক্রিপ্ট: বাটনে ক্লিক করলে অ্যানিমেটেড স্ক্রোল
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+
+    // ডাইনামিক ইয়ার: footer আপডেট
+    (function(){
+      const foot = document.querySelector('footer');
+      if(foot){
+        foot.innerHTML = '© ' + new Date().getFullYear() + ' তোমার নাম — তৈরি করা হয়েছে ChatGPT এর সাহায্যে';
+      }
+    })();
+  </script>
+</body>
+</html>
